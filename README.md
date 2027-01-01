@@ -1,5 +1,7 @@
 # MC-ERIS · iOS 动态锁屏壁纸
 
+![预览](preview.gif)
+
 基于 [tendies-builder](https://github.com/DdRusher/tendies-builder) 用 Python 构建的 `.tendies` 动态壁纸。
 
 
